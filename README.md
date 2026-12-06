@@ -1,16 +1,33 @@
-# ostad_course_project
+# CRUD App — Flutter
 
-A new Flutter project.
+A Flutter learning project organized into controller, model, screen, utility, and widget layers. The repository structure indicates a CRUD-oriented application; inspect the feature screens and controllers for the exact data entity and operations implemented.
 
-## Getting Started
+## Technology
+- Flutter and Dart
+- Material UI
+- Dart SDK: `^3.9.0` (see `pubspec.yaml`)
 
-This project is a starting point for a Flutter application.
+## Project Structure
+- `lib/controller/` — application/controller logic
+- `lib/model/` — data models
+- `lib/screens/` — application screens
+- `lib/utils/` — shared utilities
+- `lib/widgets/` — reusable UI components
+- `test/` — Flutter tests
 
-A few resources to get you started if this is your first Flutter project:
+## Setup
+```bash
+git clone https://github.com/nurul-00/CRUD_ASSIGNMENT.git
+cd CRUD_ASSIGNMENT
+flutter pub get
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Quality Checks
+```bash
+flutter analyze
+flutter test
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Notes
+This is an educational project. Confirm the exact CRUD entity, persistence mechanism, and supported operations from the source before describing it as production-ready. No license is currently specified.
